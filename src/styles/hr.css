@@ -1,0 +1,37 @@
+/* =====================================================================
+   Hero IPTV: final layer. Square-ish tags, scarlet rules, plain navy
+   sections separated by one slightly lighter tone and a hairline.
+   ===================================================================== */
+
+.btn { border-radius: 6px; }
+.btn--primary { background: var(--c1); }
+.btn--primary:hover { background: #bf2233; }
+.section--alt { background: var(--bg-2); border-block: 1px solid var(--border); }
+
+/* Hero: left copy, photo fading in from the right */
+.lu-hero { min-height: clamp(560px, 68vh, 720px); border-bottom: 1px solid var(--border); }
+.lu-hero__shade { background: linear-gradient(90deg, rgba(11, 16, 32, 0.9) 0%, rgba(11, 16, 32, 0.7) 36%, rgba(11, 16, 32, 0.08) 70%, rgba(11, 16, 32, 0) 100%); }
+.lu-hero .mi-hero__pill { border-radius: 2px; border: 0; border-left: 4px solid var(--c1); background: rgba(11, 16, 32, 0.8); padding: 7px 14px; font-weight: 600; }
+.lu-hero h1 { font-weight: 800; }
+.lu-hero__facts { gap: 10px; }
+.lu-hero__facts li { padding: 7px 12px; border: 1px solid var(--border-strong); border-radius: 4px; background: rgba(11, 16, 32, 0.6); }
+.lu-hero__facts li::before { display: none; }
+@media (max-width: 800px) {
+  .lu-hero__shade { background: rgba(11, 16, 32, 0.7); }
+  .lu-hero__facts li { padding: 6px 10px; }
+}
+
+/* Plans: a scarlet rule on every card, a full scarlet header band on the starred one */
+.plan-card { border-top: 4px solid var(--border-strong); border-radius: 8px; }
+.plan-card--star { border: 1px solid var(--c1); border-top: 4px solid var(--c1); background: var(--panel-2); }
+.plan-card__badge { border-radius: 3px; }
+.plan-card__save { border-radius: 4px; border-left: 3px solid var(--c2); background: rgba(188, 216, 240, 0.08); }
+.plan-card__perks svg { color: var(--c1); }
+
+/* Facts, cards and small details */
+.specs { border-block: 1px solid var(--border); }
+.gallery-cta { border-left: 4px solid var(--c1); border-radius: 6px; }
+.cta-band { border-top: 4px solid var(--c1); }
+.eyebrow::before { background: var(--c1); }
+.post-card, .device-card, .card { border-radius: 8px; }
+.site-footer { background: #080c18; border-top: 1px solid var(--border); }
